@@ -1,6 +1,6 @@
 :root {
   /* colors */
-  --green: hsl(75, 94%, 57%);
+  --green: rgb(197, 248, 42);
   --white: hsl(0, 0%, 100%);
   --grey-700: hsl(0, 0%, 20%);
   --grey-800: hsl(0, 0%, 12%);
@@ -12,6 +12,7 @@
 
   /* Typography */
   /* font sizes */
+  --header-3: 1rem;
   --paragraph: 0.875rem;
   /* font weings */
   --regular: 400;
@@ -19,6 +20,18 @@
   --bold: 700;
 }
 
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+img,
+picture,
+audio,
+video {
+  display: block;
+}
 /* font weights */
 .inter-400 {
   font-family: "Inter", sans-serif;
@@ -45,7 +58,7 @@
   text-align: center;
 }
 .attribution a {
-  color: hsl(228, 45%, 44%);
+  color:var(--green)
 }
 
 body {
@@ -61,16 +74,85 @@ body {
   /* Why did I tell you about css variables? */
 }
 
-.root{
-    min-height: calc(100dvh - 30px);
-    padding-inline: 16px;
+.root {
+  min-height: calc(100dvh - 30px);
+  padding-inline: 16px;
 
-    display: flex;
-    align-items: center;
-    justify-content: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
-.card{
-    background-color: var(--grey-800);
-    padding: 16px;
+.card {
+  background-color: var(--grey-800);
+  padding: 16px;
+  border-radius: 8px;
+  max-width: clamp(250px, 90%, 400px);
+  width: 100%;
+
+  /* card shadow */
+  box-shadow: 6px 3px 22px -4px var(--grey-800);
+  -webkit-box-shadow: 6px 3px 22px -4px var(--grey-800);
+  -moz-box-shadow: 6px 3px 22px -4px var(--grey-800);
+}
+
+.card .profile-image--wrapper img {
+  height: 100px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  margin-inline: auto;
+  margin-block: 16px;
+
+  /*  */
+  object-fit: contain;
+  object-position: 50%;
+}
+
+.profile-detail {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+
+  font-size: var(--paragraph);
+  text-align: center;
+}
+
+.profile-detail .username {
+  font-size: 1.2rem;
+  font-weight: var(--semi-bold);
+}
+
+.profile-detail .location {
+  color: var(--green);
+}
+
+.profile-detail .about-me {
+  color: var(--white);
+  opacity: 0.9;
+  padding-block: 16px;
+}
+
+.btn-wrapper {
+  display: flex;
+  align-items: stretch;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.btn {
+  background-color: var(--grey-700);
+  color: var(--white);
+  /* padding-block: 8px;
+  padding-inline: 16px; */
+  padding: 16px; /* shorthand format */
+  border-radius: 8px;
+  border: none;
+  font-size: var(--header-3);
+}
+
+.btn:hover {
+  background-color: var(--green);
+  color: var(--grey-800);
+  transition: background-color 300ms ease;
 }
