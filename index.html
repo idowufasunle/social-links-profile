@@ -12,42 +12,59 @@
   <title>Frontend Mentor | Social links profile</title>
 
   <!-- my stylesheet -->
-  <link rel="stylesheet" href="style.css">
+  <!-- <link rel="stylesheet" href="style.css"> -->
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
     href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,400..700;1,14..32,400..700&display=swap"
     rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+       <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            "light-green": "rgb(197, 248, 42)",
+            "full-white": "hsl(0, 0%, 100%)",
+            "grey-700": "hsl(0, 0%, 20%)",
+            "grey-800": "hsl(0, 0%, 12%)",
+            "grey-900": "hsl(0, 0%, 8%)",
+          }
+        }
+      }
+    }
+  </script>
 </head>
 
-<body class="inter-400">
-  <main class="root">
-    <div class="card">
-      <div class="profile-image--wrapper">
+<body>
+  <main class="root flex min-h-dvh px-4  items-center justify-center bg-grey-900 text-full-white shadow-lg shadow-grey-700/50 rounded-lg">
+    <div class="card bg-grey-700 p-4 rounded-xl max-w-[350px] w-full ">
+      <div class="profile-image--wrapper h-25 aspect-square rounded-full overflow-hidden my-4 mx-auto object-contain object-center">
         <img src="./assets/images/avatar-jessica.jpeg">
       </div>
-      <div class="profile-detail">
-        <h3 class="username inter-600">Jessica Randall</h3>
-        <span class="location inter-700">London, United Kingdom</span>
-        <p class="about-me">"Front-end developer and avid reader."</p>
+      <div class="profile-detail flex flex-col items-center text-center gap-1 mb-4">
+        <h3 class="username inter-600 text-lg font-bold text-full-white">Jessica Randall</h3>
+        <span class="location inter-700 text-light-green text-lg font-bold">London, United Kingdom</span>
+        <p class="about-me text-pretty font-medium text-md text-full-white/70">"Front-end developer and avid reader."</p>
       </div>
 
 
-      <div class="btn-wrapper inter-700">
-        <button class="btn">
+      <div class="btn-wrapper inter-700 flex flex-col items-stretch gap-2">
+        <button class="btn p-4 rounded-md border-none font-medium text-md hover:bg-light-green transition-colors duration-300 bg-grey-800 text-full-white">
           GitHub
         </button>
-        <button class="btn">
+        <button class="btn p-4 rounded-md border-none font-medium text-md hover:bg-light-green transition-colors duration-300 bg-grey-800 text-full-white">
           Frontend Mentor
         </button>
-        <button class="btn">
+        <button class="btn  p-4 rounded-md border-none font-medium text-md hover:bg-light-green transition-colors duration-300 bg-grey-800 text-full-white">
           LinkedIn
         </button>
-        <button class="btn">
+        <button class="btn  p-4 rounded-md border-none font-medium text-md hover:bg-light-green transition-colors duration-300 bg-grey-800 text-full-white">
           Twitter
         </button>
-        <button class="btn">
+        <button class="btn  p-4 rounded-md border-none font-medium text-md hover:bg-light-green transition-colors duration-300 bg-grey-800 text-full-white">
           Instagram
         </button>
 
